@@ -12,7 +12,8 @@ apt install apache2 -y
 a2enmod rewrite
 
 # Instalamos PHP y las extensiones que necesita Moodle
-apt install php libapache2-mod-php php-mysql -y
+apt install -y php php-cli libapache2-mod-php php-mysql \
+  php-xml php-mbstring php-curl php-zip php-gd php-intl php-soap
 
 # Creamos el directorio public y copiamos el virtual host
 mkdir -p /var/www/html/public
